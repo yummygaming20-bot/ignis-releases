@@ -76,3 +76,15 @@ Di MIUI, HyperOS, dan ColorOS, matikan *battery optimization* untuk Ignis supaya
 ## Keamanan
 
 APK ditandatangani dengan satu kunci yang sama untuk semua versi. Unduh hanya dari halaman Releases ini. Kalau Android menolak update karena tanda tangan berbeda, jangan pasang APK dari sumber lain; uninstall dulu lalu pasang ulang dari sini.
+
+## Lisensi
+
+Ignis menggunakan **Ignis Restricted License (IRL) v1.0**.
+
+Aplikasi ini boleh digunakan secara pribadi, tetapi tidak boleh dimodifikasi,
+dijual kembali, direpack, atau didistribusikan ulang tanpa izin tertulis
+dari pemegang hak cipta.
+
+Ketentuan lengkap dapat dibaca pada file [LICENSE](LICENSE).
+
+**Copyright © 2026 Levil Hunter. All rights reserved.**
