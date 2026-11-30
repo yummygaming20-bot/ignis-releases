@@ -1,0 +1,78 @@
+<div align="center">
+
+<img src="assets/logo.png" width="120" alt="Logo Ignis" />
+
+# Ignis
+
+**Pengatur performa Android berbasis Shizuku.**
+Preset performa, monitor suhu dan FPS, peringatan panas, dan profil otomatis per game.
+
+[![Versi](https://img.shields.io/github/v/release/yummygaming20-bot/ignis-releases?style=for-the-badge&label=Versi&color=FF6B2C)](https://github.com/yummygaming20-bot/ignis-releases/releases/latest)
+[![Unduhan](https://img.shields.io/github/downloads/yummygaming20-bot/ignis-releases/total?style=for-the-badge&label=Unduhan&color=2BB5C9)](https://github.com/yummygaming20-bot/ignis-releases/releases)
+![Android](https://img.shields.io/badge/Android-11%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Wilayah](https://img.shields.io/badge/Khusus-Indonesia-E5231B?style=for-the-badge)
+
+<a href="https://github.com/yummygaming20-bot/ignis-releases/releases/latest">
+  <img src="https://img.shields.io/badge/%E2%AC%87%20UNDUH%20APK-FF6B2C?style=for-the-badge" alt="Unduh APK" height="52" />
+</a>
+
+</div>
+
+---
+
+## Di mana APK-nya?
+
+1. Buka halaman **[Rilis terbaru](https://github.com/yummygaming20-bot/ignis-releases/releases/latest)**
+   (atau tab **Releases** di sebelah kanan halaman ini).
+2. Gulir ke bagian **Assets** di paling bawah rilis.
+3. Ketuk file **`Ignis-vX.Y.Z.apk`** untuk mengunduh. File `.sha256` di sebelahnya hanya untuk verifikasi, tidak perlu dipasang.
+
+> Kode sumber bersifat privat. Repo ini hanya berisi APK yang sudah jadi.
+
+## Cara pasang
+
+1. Unduh APK seperti di atas, lalu buka file-nya. Kalau diminta, izinkan browser atau pengelola file untuk **memasang aplikasi dari sumber ini**.
+2. Pasang **[Shizuku](https://github.com/RikkaApps/Shizuku/releases)** dan nyalakan:
+   Opsi pengembang → **Wireless debugging** → di Shizuku pilih **Pairing**, lalu **Start**.
+3. Buka Ignis, beri izin Shizuku saat diminta, pilih preset.
+
+Shizuku perlu dinyalakan ulang setiap HP restart.
+
+## Update
+
+Ignis mengecek rilis terbaru setiap dibuka. Kalau ada versi baru, muncul dialog **Update**: tekan, tunggu unduhan selesai, lalu konfirmasi di installer Android. Tidak perlu uninstall.
+
+## Verifikasi unduhan (opsional)
+
+Pastikan APK utuh dengan mencocokkan SHA-256. Taruh `.apk` dan `.apk.sha256` di folder yang sama, lalu di Termux:
+
+```sh
+sha256sum -c Ignis-vX.Y.Z.apk.sha256
+```
+
+Hasilnya harus `OK`.
+
+## Persyaratan
+
+| | |
+|---|---|
+| Android | 11 atau lebih baru (wireless debugging) |
+| Game Mode | Android 12+ |
+| Batas resolusi dan FPS | Android 13+ |
+| Wilayah | Hanya untuk pengguna di Indonesia |
+| Tambahan | Shizuku |
+
+Di MIUI, HyperOS, dan ColorOS, matikan *battery optimization* untuk Ignis supaya monitor tidak dimatikan sistem.
+
+## Fitur
+
+- **Preset** Hemat, Seimbang, Performa, Kompetitif, disesuaikan dengan chipset dan refresh rate layar.
+- **Monitor** suhu baterai dan CPU, frekuensi, GPU, RAM, daya, ping, dan FPS asli. Angka yang tidak terbaca di suatu HP ditampilkan "Tidak tersedia", bukan ditebak.
+- **Peringatan panas** dengan saran dan tombol aksi.
+- **Layar mengambang** yang muncul otomatis saat game dibuka.
+- **Profil otomatis per game** dan **riwayat sesi** dengan perbandingan antar preset.
+- **Tema** Terang, Gelap, dan Kaca.
+
+## Keamanan
+
+APK ditandatangani dengan satu kunci yang sama untuk semua versi. Unduh hanya dari halaman Releases ini. Kalau Android menolak update karena tanda tangan berbeda, jangan pasang APK dari sumber lain; uninstall dulu lalu pasang ulang dari sini.
