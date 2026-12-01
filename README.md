@@ -4,7 +4,7 @@
 
 # Ignis
 
-**Pengatur performa Android berbasis Shizuku.**
+**Pengatur performa Android dengan ADB bawaan, tanpa aplikasi tambahan.**
 Preset performa, monitor suhu dan FPS, peringatan panas, dan profil otomatis per game.
 
 [![Versi](https://img.shields.io/github/v/release/yummygaming20-bot/ignis-releases?style=for-the-badge&label=Versi&color=FF6B2C)](https://github.com/yummygaming20-bot/ignis-releases/releases/latest)
@@ -32,11 +32,14 @@ Preset performa, monitor suhu dan FPS, peringatan panas, dan profil otomatis per
 ## Cara pasang
 
 1. Unduh APK seperti di atas, lalu buka file-nya. Kalau diminta, izinkan browser atau pengelola file untuk **memasang aplikasi dari sumber ini**.
-2. Pasang **[Shizuku](https://github.com/RikkaApps/Shizuku/releases)** dan nyalakan:
-   Opsi pengembang → **Wireless debugging** → di Shizuku pilih **Pairing**, lalu **Start**.
-3. Buka Ignis, beri izin Shizuku saat diminta, pilih preset.
+2. Sambungkan HP ke **Wi-Fi**, buka Ignis, lalu tekan **Mulai pairing**. Halaman Opsi pengembang akan terbuka.
+3. Di Opsi pengembang, nyalakan **Wireless debugging**, lalu pilih **Pasangkan perangkat dengan kode pairing**.
+4. Ketik **6 digit kode** itu di notifikasi Ignis (izinkan notifikasi kalau diminta). Kalau layar dibagi dua, bisa juga lewat kolom di kartu Beranda.
+5. Selesai. Ignis tersambung sendiri, lalu pilih preset.
 
-Shizuku perlu dinyalakan ulang setiap HP restart.
+Pairing cukup **sekali**. Setelah HP restart, cukup nyalakan lagi **Wireless debugging** dan Ignis menyambung otomatis, tanpa pairing ulang. Tidak perlu Shizuku atau aplikasi lain.
+
+Kalau status berubah menjadi "ADB belum tersambung", pastikan Wi-Fi tersambung dan Wireless debugging menyala, lalu tekan **Cek lagi**. Kalau perangkat Ignis sudah dihapus dari daftar Wireless debugging, tekan **Pasangkan ulang**.
 
 ## Update
 
@@ -60,12 +63,13 @@ Hasilnya harus `OK`.
 | Game Mode | Android 12+ |
 | Batas resolusi dan FPS | Android 13+ |
 | Wilayah | Hanya untuk pengguna di Indonesia |
-| Tambahan | Shizuku |
+| Jaringan | Wi-Fi tersambung (internet tidak wajib) |
 
 Di MIUI, HyperOS, dan ColorOS, matikan *battery optimization* untuk Ignis supaya monitor tidak dimatikan sistem.
 
 ## Fitur
 
+- **ADB bawaan**: pairing sekali lewat Wireless debugging, tanpa Shizuku dan tanpa komputer.
 - **Preset** Hemat, Seimbang, Performa, Kompetitif, disesuaikan dengan chipset dan refresh rate layar.
 - **Monitor** suhu baterai dan CPU, frekuensi, GPU, RAM, daya, ping, dan FPS asli. Angka yang tidak terbaca di suatu HP ditampilkan "Tidak tersedia", bukan ditebak.
 - **Peringatan panas** dengan saran dan tombol aksi.
@@ -76,6 +80,8 @@ Di MIUI, HyperOS, dan ColorOS, matikan *battery optimization* untuk Ignis supaya
 ## Keamanan
 
 APK ditandatangani dengan satu kunci yang sama untuk semua versi. Unduh hanya dari halaman Releases ini. Kalau Android menolak update karena tanda tangan berbeda, jangan pasang APK dari sumber lain; uninstall dulu lalu pasang ulang dari sini.
+
+Kunci pairing ADB dibuat di HP kamu dan disimpan di penyimpanan privat Ignis, tidak dikirim ke mana pun. Koneksi ADB hanya berjalan di HP itu sendiri (localhost).
 
 ## Lisensi
 
